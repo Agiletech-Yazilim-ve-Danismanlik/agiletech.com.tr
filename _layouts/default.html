@@ -1,0 +1,108 @@
+{%- assign s = site.data.sirket -%}
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.baslik_tam %}{{ page.baslik_tam }}{% else %}{{ page.title }} | {{ s.kisa_ad }}{% endif %}</title>
+<meta name="description" content="{{ page.description }}">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#26262B">
+{%- if page.taslak or page.noindex %}
+<meta name="robots" content="noindex">
+{%- endif %}
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header class="ust">
+  <div class="kap ust-ic">
+    <a class="marka" href="/">
+      <img src="/assets/img/logo-yazi.png" alt="AgileTech — ana sayfa" width="129" height="30">
+    </a>
+    <nav aria-label="Ana menü">
+      <ul class="menu">
+        {%- for l in site.data.menu %}
+        <li><a href="{{ l.url }}"{% if page.url == l.url %} aria-current="page"{% endif %}>{{ l.ad }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="icerik" tabindex="-1">
+{%- if page.hero %}
+<div class="hero">
+  <div class="kap hero-ic">
+    <div class="hero-metin">
+      <h1>Fikirden ürüne, <br>çevik yazılım</h1>
+      <p class="hero-ozet">{{ s.ozet }}</p>
+      <p class="dugmeler">
+        <a class="dugme dugme-acik" href="mailto:{{ s.eposta }}">İletişime geçin</a>
+        <a class="ok-bag ok-bag-acik" href="#hizmetler">Hizmetlerimiz <span aria-hidden="true">↓</span></a>
+      </p>
+    </div>  </div>
+</div>
+{%- else %}
+<div class="sayfa-bas">
+  <div class="kap">
+    <h1>{{ page.title }}</h1>
+    {%- if page.giris %}
+    <p class="sayfa-giris">{{ page.giris }}</p>
+    {%- endif %}
+  </div>
+</div>
+{%- endif %}
+
+{%- if page.tam_genislik %}
+{{ content }}
+{%- else %}
+<div class="kap sayfa-govde">
+  {%- if page.taslak %}
+  <div class="taslak" role="note">
+    <p><strong>TASLAK</strong> — Bu sayfanın metni hukuki inceleme sürecindedir ve henüz yürürlükte değildir.</p>
+  </div>
+  {%- endif %}
+  {{ content }}
+  {%- if page.guncelleme %}
+  <p class="guncelleme">Son güncelleme: {{ page.guncelleme }}</p>
+  {%- endif %}
+</div>
+{%- endif %}
+</main>
+
+<footer class="alt">
+  <div class="kap alt-ic">
+    <div class="alt-sirket">
+      <p class="alt-marka"><img src="/assets/img/logo-yazi-koyu.png" alt="AgileTech" width="129" height="30"></p>
+      <p class="alt-unvan">{{ s.unvan }}</p>
+      <address>
+        {% include deger.html v=s.adres %}<br>
+        E-posta: {% include eposta.html %}
+      </address>
+    </div>
+    <nav class="alt-sutun" aria-labelledby="alt-kurumsal">
+      <p class="alt-baslik" id="alt-kurumsal">Kurumsal</p>
+      <ul>
+        <li><a href="/hakkimizda/">Hakkımızda</a></li>
+        <li><a href="/kunye/">Şirket Bilgileri (Künye)</a></li>
+        <li><a href="/iletisim/">İletişim</a></li>
+      </ul>
+    </nav>
+    <nav class="alt-sutun" aria-labelledby="alt-yasal">
+      <p class="alt-baslik" id="alt-yasal">Yasal</p>
+      <ul>
+        <li><a href="/kvkk/">KVKK Aydınlatma Metni</a></li>
+        <li><a href="/cerez-politikasi/">Çerez Politikası</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="kap">
+    <p class="telif">© {{ site.time | date: "%Y" }} {{ s.unvan }}. Tüm hakları saklıdır.</p>
+  </div>
+</footer>
+</body>
+</html>

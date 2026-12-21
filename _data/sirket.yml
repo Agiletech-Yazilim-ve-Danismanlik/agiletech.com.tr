@@ -1,0 +1,47 @@
+# ŞİRKET BİLGİLERİ — TEK KAYNAK
+# Sitedeki tüm şirket bilgileri (footer, künye, iletişim, ana sayfa) buradan okunur.
+# "[DOLDUR" ile başlayan değerler sitede sarı işaretli görünür; gerçek bilgiyle değiştirin.
+# Unvan ve adres D-U-N-S kaydıyla birebir aynı olmalıdır.
+
+unvan: "Agiletech Yazılım ve Danışmanlık Limited Şirketi"
+unvan_duns: "AGILETECH YAZILIM VE DANISMANLIK LIMITED SIRKETI"
+kisa_ad: "Agiletech Yazılım ve Danışmanlık"
+
+# Merkez adresi — D-U-N-S kaydındaki adresle aynı olmalı.
+adres: "Maslak Mah. AOS 55. Sk. 42 Maslak B Blok No:4 İç Kapı No: 542 Sarıyer / İSTANBUL"
+
+# E-posta: doldurulunca sitede mailto: bağlantısına dönüşür.
+eposta: "info@agiletech.com.tr"
+
+mersis_no: "0009191005900001"
+ticaret_sicil_mudurlugu: "T.C. İstanbul Ticaret Sicil Müdürlüğü"
+ticaret_sicil_no: "1035838"
+
+# Vergi bilgisi yalnızca vergi_yayinla: true ise künyede görünür.
+vergi_yayinla: true
+vergi_dairesi: "Maslak"
+vergi_no: "0091910059"
+
+# KEP adresi (isteğe bağlı). Boş bırakılırsa künyede görünmez.
+kep: ""
+
+# Ana sayfa giriş bölümü.
+ozet: "Agiletech; işletmeler için mobil ve web uygulamaları geliştiren, yazılım ve dijital dönüşüm alanlarında danışmanlık sunan bir yazılım şirketidir."
+
+# Hakkımızda sayfası: her satır bir paragraf.
+hakkimizda:
+  - "Agiletech Yazılım ve Danışmanlık Limited Şirketi, İstanbul merkezli bir yazılım geliştirme ve danışmanlık şirketidir."
+  - "İşletmeler için mobil ve web uygulamaları geliştiriyor; yazılım mimarisi ve dijital dönüşüm konularında danışmanlık sunuyoruz."
+  - "Çalışmalarımızda çevik (agile) yöntemleri benimsiyor, işi küçük ve ölçülebilir adımlarla, sürekli geri bildirimle ilerletiyoruz."
+  - "Geliştirdiğimiz her çözümde sadeliğe, güvenliğe ve kişisel verilerin korunmasına öncelik veriyoruz."
+
+# Hizmetler (ana sayfada listelenir). Başlık ve kısa açıklama.
+hizmetler:
+  - baslik: "Mobil uygulama geliştirme"
+    aciklama: "iOS ve Android için uygulama tasarımı, geliştirme ve mağazalarda yayın."
+  - baslik: "Web uygulamaları"
+    aciklama: "İşletmeye özel web tabanlı uygulamalar ve entegrasyonlar."
+  - baslik: "Yazılım danışmanlığı"
+    aciklama: "Mimari, teknoloji seçimi ve dijital dönüşüm danışmanlığı."
+  - baslik: "Bakım ve destek"
+    aciklama: "Yayındaki yazılımların güncellenmesi ve teknik desteği."

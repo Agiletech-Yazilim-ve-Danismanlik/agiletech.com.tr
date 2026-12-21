@@ -1,0 +1,2 @@
+{%- assign e = site.data.sirket.eposta -%}
+{%- if e contains "[DOLDUR" -%}<mark class="doldur">{{ e }}</mark>{%- else -%}<a href="mailto:{{ e }}">{{ e }}</a>{%- endif -%}

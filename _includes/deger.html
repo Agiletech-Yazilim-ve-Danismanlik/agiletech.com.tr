@@ -1,0 +1,2 @@
+{%- comment -%}Bir değeri yazar; "[DOLDUR" içeriyorsa sarı işaretli gösterir.{%- endcomment -%}
+{%- if include.v contains "[DOLDUR" -%}<mark class="doldur">{{ include.v }}</mark>{%- else -%}{{ include.v }}{%- endif -%}

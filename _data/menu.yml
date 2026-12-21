@@ -1,0 +1,6 @@
+- ad: "Ana Sayfa"
+  url: "/"
+- ad: "Hakkımızda"
+  url: "/hakkimizda/"
+- ad: "İletişim"
+  url: "/iletisim/"
