@@ -1,0 +1,14 @@
+---
+layout: default
+title: Hakkımızda
+giris: "İstanbul merkezli bir yazılım geliştirme ve danışmanlık şirketiyiz."
+description: "Agiletech Yazılım ve Danışmanlık Limited Şirketi hakkında: mobil ve web uygulama geliştirme, yazılım danışmanlığı ve dijital dönüşüm."
+permalink: /hakkimizda/
+---
+{%- assign s = site.data.sirket -%}
+<div class="metin">
+{%- for p in s.hakkimizda %}
+  <p>{% include deger.html v=p %}</p>
+{%- endfor %}
+  <p>Şirketimizin yasal bilgileri için <a href="/kunye/">Şirket Bilgileri (Künye)</a> sayfasına bakabilirsiniz.</p>
+</div>

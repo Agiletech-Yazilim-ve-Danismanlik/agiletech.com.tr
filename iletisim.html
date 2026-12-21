@@ -1,0 +1,23 @@
+---
+layout: default
+title: İletişim
+giris: "Bize e-posta ile ulaşabilirsiniz."
+description: "Agiletech Yazılım ve Danışmanlık Limited Şirketi iletişim bilgileri: adres ve e-posta."
+permalink: /iletisim/
+---
+{%- assign s = site.data.sirket -%}
+<div class="iki-sutun">
+  <div>
+    <h2>Adres ve iletişim</h2>
+    <dl class="bilgi">
+      <dt>Ticari unvan</dt><dd>{{ s.unvan }}</dd>
+      <dt>Adres</dt><dd>{% include deger.html v=s.adres %}</dd>
+      <dt>E-posta</dt><dd>{% include eposta.html %}</dd>
+    </dl>
+  </div>
+  <div class="kutu">
+    <h2>Bize yazın</h2>
+    <p>Sorularınız ve proje talepleriniz için bize e-posta gönderebilirsiniz. Bu sitede iletişim formu bulunmamaktadır.</p>
+    <p><a class="dugme" href="mailto:{{ s.eposta }}">E-posta gönderin</a></p>
+  </div>
+</div>

@@ -1,0 +1,19 @@
+# Agiletech kurumsal web sitesi — Jekyll yapılandırması
+# GitHub Pages bu dosyayı okuyup siteyi kendisi derler.
+
+title: Agiletech
+url: "https://agiletech.com.tr"
+lang: tr
+encoding: utf-8
+timezone: Europe/Istanbul
+
+# Eklenti kullanılmıyor; sitemap ve robots elle üretiliyor.
+plugins: []
+
+# Siteye dahil edilmeyecek dosyalar
+exclude:
+  - README.md
+  - YAYINA-ALMA.md
+  - KALAN-ISLER.md
+  - Gemfile
+  - Gemfile.lock

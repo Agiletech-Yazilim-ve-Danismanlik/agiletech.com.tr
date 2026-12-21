@@ -1,0 +1,73 @@
+---
+layout: default
+title: Ana Sayfa
+baslik_tam: "Agiletech Yazılım ve Danışmanlık | Yazılım Geliştirme ve Danışmanlık"
+description: "Agiletech Yazılım ve Danışmanlık Limited Şirketi: mobil ve web uygulama geliştirme, yazılım danışmanlığı, bakım ve destek. İstanbul."
+permalink: /
+hero: true
+tam_genislik: true
+---
+{%- assign s = site.data.sirket -%}
+<section class="bolum" id="hizmetler" aria-labelledby="hizmetler-baslik">
+  <div class="kap bolum-ic">
+    <p class="bolum-no" aria-hidden="true">01</p>
+    <div>
+      <h2 id="hizmetler-baslik">Hizmetler</h2>
+      <ul class="hizmetler">
+        {%- for h in s.hizmetler %}
+        <li>
+          <h3>{{ h.baslik }}</h3>
+          <p>{{ h.aciklama }}</p>
+        </li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="bolum bolum-beyaz" aria-labelledby="yaklasim-baslik">
+  <div class="kap bolum-ic">
+    <p class="bolum-no" aria-hidden="true">02</p>
+    <div>
+      <h2 id="yaklasim-baslik">Çalışma biçimimiz</h2>
+      <p class="bolum-giris">Küçük adımlar, kısa döngüler, sürekli geri bildirim.</p>
+      <ol class="adimlar">
+        <li><h3>Keşif</h3><p>İhtiyacı ve hedefleri birlikte netleştiririz.</p></li>
+        <li><h3>Tasarım</h3><p>Kullanıcı deneyimini ve teknik mimariyi planlarız.</p></li>
+        <li><h3>Geliştirme</h3><p>Kısa döngülerle geliştirir, düzenli olarak paylaşırız.</p></li>
+        <li><h3>Yayın ve destek</h3><p>Yayına alır, izler ve iyileştiririz.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="bolum" aria-labelledby="kurumsal-baslik">
+  <div class="kap bolum-ic">
+    <p class="bolum-no" aria-hidden="true">03</p>
+    <div>
+      <h2 id="kurumsal-baslik">Şirket bilgileri</h2>
+      <div class="iki-sutun">
+        <dl class="bilgi">
+          <dt>Ticaret unvanı</dt><dd>{{ s.unvan }}</dd>
+          <dt>MERSİS no</dt><dd>{% include deger.html v=s.mersis_no %}</dd>
+          <dt>Ticaret sicil</dt><dd>{% include deger.html v=s.ticaret_sicil_mudurlugu %}, {% include deger.html v=s.ticaret_sicil_no %}</dd>
+          {%- if s.vergi_yayinla %}
+          <dt>Vergi dairesi / no</dt><dd>{% include deger.html v=s.vergi_dairesi %} / {% include deger.html v=s.vergi_no %}</dd>
+          {%- endif %}
+        </dl>
+        <dl class="bilgi">
+          <dt>Adres</dt><dd>{% include deger.html v=s.adres %}</dd>
+          <dt>E-posta</dt><dd>{% include eposta.html %}</dd>
+        </dl>
+      </div>
+      <p class="ok-satir"><a class="ok-bag" href="/kunye/">Tüm şirket bilgileri <span aria-hidden="true">→</span></a></p>
+    </div>
+  </div>
+</section>
+
+<section class="cagri" aria-labelledby="cagri-baslik">
+  <div class="kap cagri-ic">
+    <h2 id="cagri-baslik">Bir projeniz mi var?</h2>
+    <p>Bize yazın, ihtiyacınızı birlikte değerlendirelim. <a href="mailto:{{ s.eposta }}">{{ s.eposta }}</a></p>
+  </div>
+</section>

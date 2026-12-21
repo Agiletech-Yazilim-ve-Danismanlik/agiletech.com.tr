@@ -1,0 +1,26 @@
+---
+layout: default
+title: Şirket Bilgileri (Künye)
+giris: "Şirketimizin resmi kayıt ve iletişim bilgileri."
+description: "Agiletech Yazılım ve Danışmanlık Limited Şirketi künye bilgileri: ticaret unvanı, merkez adresi, MERSİS, ticaret sicil ve vergi numarası."
+permalink: /kunye/
+---
+{%- assign s = site.data.sirket -%}
+<div class="dar">
+<dl class="bilgi">
+  <dt>Ticaret unvanı</dt><dd>{{ s.unvan }}</dd>
+  <dt>D-U-N-S kaydındaki unvan</dt><dd lang="en">{{ s.unvan_duns }}</dd>
+  <dt>Merkez adresi</dt><dd>{% include deger.html v=s.adres %}</dd>
+  <dt>MERSİS numarası</dt><dd>{% include deger.html v=s.mersis_no %}</dd>
+  <dt>Ticaret sicil müdürlüğü</dt><dd>{% include deger.html v=s.ticaret_sicil_mudurlugu %}</dd>
+  <dt>Ticaret sicil numarası</dt><dd>{% include deger.html v=s.ticaret_sicil_no %}</dd>
+  {%- if s.vergi_yayinla %}
+  <dt>Vergi dairesi</dt><dd>{% include deger.html v=s.vergi_dairesi %}</dd>
+  <dt>Vergi numarası</dt><dd>{% include deger.html v=s.vergi_no %}</dd>
+  {%- endif %}
+  <dt>E-posta</dt><dd>{% include eposta.html %}</dd>
+  {%- if s.kep != "" and s.kep %}
+  <dt>KEP adresi</dt><dd>{{ s.kep }}</dd>
+  {%- endif %}
+</dl>
+</div>
